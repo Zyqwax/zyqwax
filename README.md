@@ -4,9 +4,13 @@
   </a>
 </p>
 
+<h2 align="center">👋 Merhaba, ben bir junior full-stack geliştiriciyim</h2>
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Caveat&weight=600&size=26&pause=1000&color=2f81f7&center=true&vCenter=true&width=900&height=44&lines=Junior%20full-stack%20geli%C5%9Ftiriciyim.%20Web%20ve%20mobil%20tarafta%20React%20ekosisteminde%20uygulamalar%20geli%C5%9Ftiriyorum.;Ege%20%C3%9Cniversitesi%20Bilgisayar%20M%C3%BChendisli%C4%9Fi%20%C3%B6%C4%9Frencisiyim%20(2026%20%E2%80%93%20devam%20ediyor)." alt="Typing headlines" />
+  🌐 Web ve mobil uygulamalar geliştiriyorum; ağırlıklı olarak <strong>React ekosisteminde</strong> çalışıyorum.<br>
+  🎓 <strong>Ege Üniversitesi</strong> Bilgisayar Mühendisliği öğrencisiyim <em>(2026 – devam ediyor)</em>.
 </p>
+
 
 ### 🛠️ Teknik
 
@@ -45,7 +49,7 @@
   <a href="mailto:mail@gozlu.dev"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 </p>
 
-### 📈 Katkılar
+<!-- ### 📈 Katkılar -->
 
 <!--
 <p align="center">
